@@ -1,0 +1,125 @@
+/* ===== Base Layout ===== */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff1eb 0%, #ffe0d2 100%);
+    min-height: 100vh;
+}
+
+/* ===== Heading ===== */
+h1 {
+    color: #c75b39;
+    margin-bottom: 35px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Button ===== */
+button {
+    background: linear-gradient(135deg, #ff9a76 0%, #ff7b54 100%);
+    color: white;
+    padding: 14px 34px;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(255, 123, 84, 0.3);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(255, 123, 84, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ===== User Card Container ===== */
+#user {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(199, 91, 57, 0.15);
+    border: 1px solid rgba(255, 160, 122, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* ===== Card Layout ===== */
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ===== Profile Image ===== */
+.user-card img {
+    border-radius: 50%;
+    border: 4px solid #ff9a76;
+    box-shadow: 0 6px 18px rgba(255, 123, 84, 0.3);
+}
+
+/* ===== User Info ===== */
+.user-info {
+    flex: 1;
+    min-width: 220px;
+    text-align: left;
+}
+
+.user-info h2 {
+    margin: 0 0 12px 0;
+    color: #b84a2b;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.user-info p {
+    margin: 8px 0;
+    color: #7a3e2f;
+    font-size: 15px;
+}
+
+.user-info strong {
+    color: #ff7b54;
+    font-weight: 600;
+}
+
+/* ===== Loading State ===== */
+.loading {
+    color: #ff7b54;
+    font-weight: 500;
+}
+
+/* ===== Error State ===== */
+.error {
+    color: #b00020;
+    padding: 15px;
+    background-color: rgba(255, 0, 80, 0.08);
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+    .user-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .user-info {
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
